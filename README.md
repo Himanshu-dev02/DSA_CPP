@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0001-two-sum) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0027-remove-element) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Hash Table
@@ -34,5 +35,6 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0027-remove-element) |
 <!---LeetCode Topics End-->
