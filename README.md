@@ -48,4 +48,8 @@
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0035-search-insert-position) |
+## String
+|  |
+| ------- |
+| [0058-length-of-last-word](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0058-length-of-last-word) |
 <!---LeetCode Topics End-->
