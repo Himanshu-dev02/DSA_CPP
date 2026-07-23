@@ -14,6 +14,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0001-two-sum) |
+| [0013-roman-to-integer](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0013-roman-to-integer) |
 ## Linked List
 |  |
 | ------- |
@@ -24,6 +25,7 @@
 | [0002-add-two-numbers](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0009-palindrome-number) |
+| [0013-roman-to-integer](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0013-roman-to-integer) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/2520-count-the-digits-that-divide-a-number) |
 ## Recursion
@@ -51,5 +53,6 @@
 ## String
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0013-roman-to-integer) |
 | [0058-length-of-last-word](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0058-length-of-last-word) |
 <!---LeetCode Topics End-->
