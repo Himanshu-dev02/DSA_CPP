@@ -1,22 +1,26 @@
+ #include <unordered_map>
 class Solution {
 public:
-    vector<int> twoSum(vector<int>& nums, int target) {
-        unordered_map<int, int> numMap;
-        int n = nums.size();
+    vector<int> twoSum(vector<int>& nums, int target) { 
+        const size_t size = nums.size();
+        unordered_map<int,size_t> index_of;
+        index_of.reserve(size);
 
-        // Build the hash table
-        for (int i = 0; i < n; i++) {
-            numMap[nums[i]] = i;
-        }
+        for(int i = 0 ; i < size ; i++){
 
-        // Find the complement
-        for (int i = 0; i < n; i++) {
-            int complement = target - nums[i];
-            if (numMap.count(complement) && numMap[complement] != i) {
-                return {i, numMap[complement]};
+            const int complement = target-nums[i];
+            const auto it = index_of.find(complement);
+
+            if(it != index_of.end()){
+                return {
+                    static_cast<int>(it->second),
+                    static_cast<int>(i)
+                };
             }
+
+            index_of.emplace(nums[i],i);
         }
 
-        return {}; // No solution found
+        return {};
     }
 };
