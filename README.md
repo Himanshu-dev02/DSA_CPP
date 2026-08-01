@@ -49,6 +49,7 @@
 | [0027-remove-element](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0088-merge-sorted-array](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0088-merge-sorted-array) |
+| [0125-valid-palindrome](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0125-valid-palindrome) |
 ## Greedy
 |  |
 | ------- |
@@ -64,6 +65,7 @@
 | [0020-valid-parentheses](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0058-length-of-last-word](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0058-length-of-last-word) |
+| [0125-valid-palindrome](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0125-valid-palindrome) |
 ## Sorting
 |  |
 | ------- |
