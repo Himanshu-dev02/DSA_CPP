@@ -66,6 +66,7 @@
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0058-length-of-last-word](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0125-valid-palindrome) |
+| [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Sorting
 |  |
 | ------- |
@@ -98,4 +99,16 @@
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Graph Theory
+|  |
+| ------- |
+| [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
+## Shortest Path
+|  |
+| ------- |
+| [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 <!---LeetCode Topics End-->
