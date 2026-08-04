@@ -18,6 +18,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0001-two-sum) |
+| [0003-longest-substring-without-repeating-characters](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0013-roman-to-integer) |
 ## Linked List
 |  |
@@ -61,6 +62,7 @@
 ## String
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0013-roman-to-integer) |
 | [0020-valid-parentheses](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
@@ -111,4 +113,8 @@
 |  |
 | ------- |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
+## Sliding Window
+|  |
+| ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0003-longest-substring-without-repeating-characters) |
 <!---LeetCode Topics End-->
