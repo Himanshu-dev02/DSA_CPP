@@ -48,6 +48,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0005-longest-palindromic-substring) |
 | [0011-container-with-most-water](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0016-3sum-closest) |
@@ -68,6 +69,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0005-longest-palindromic-substring](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0005-longest-palindromic-substring) |
 | [0008-string-to-integer-atoi](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0008-string-to-integer-atoi) |
 | [0013-roman-to-integer](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0013-roman-to-integer) |
 | [0020-valid-parentheses](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0020-valid-parentheses) |
@@ -101,6 +103,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0005-longest-palindromic-substring) |
 | [0118-pascals-triangle](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0118-pascals-triangle) |
 ## Stack
 |  |
@@ -134,4 +137,8 @@
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0067-add-binary) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
