@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0001-two-sum) |
+| [0004-median-of-two-sorted-arrays](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0004-median-of-two-sorted-arrays) |
 | [0011-container-with-most-water](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0016-3sum-closest) |
@@ -68,6 +69,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0004-median-of-two-sorted-arrays) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0035-search-insert-position) |
 ## String
@@ -94,6 +96,7 @@
 ## Divide and Conquer
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0004-median-of-two-sorted-arrays) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 ## Tree
 |  |
