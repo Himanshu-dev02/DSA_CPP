@@ -41,6 +41,7 @@
 | [0013-roman-to-integer](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0067-add-binary) |
+| [0168-excel-sheet-column-title](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0168-excel-sheet-column-title) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/2520-count-the-digits-that-divide-a-number) |
 ## Recursion
@@ -89,6 +90,7 @@
 | [0058-length-of-last-word](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0067-add-binary) |
 | [0125-valid-palindrome](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0125-valid-palindrome) |
+| [0168-excel-sheet-column-title](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0168-excel-sheet-column-title) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Sorting
 |  |
