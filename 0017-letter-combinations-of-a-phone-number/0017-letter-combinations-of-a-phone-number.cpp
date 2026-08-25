@@ -1,28 +1,38 @@
 class Solution {
 public:
-    void backtrack(const string& digits, int idx, string comb, vector<string>& res, const unordered_map<char, string>& digitToLetters) {
-        if(idx == digits.length()){
-            res.push_back(comb);
+    vector<string> letterCombinations(string digits) {
+        vector<string> result;
+        if (digits.empty()) return result;
+        
+        unordered_map<char, string> mapping = {
+            {'2', "abc"},
+            {'3', "def"},
+            {'4', "ghi"},
+            {'5', "jkl"},
+            {'6', "mno"},
+            {'7', "pqrs"},
+            {'8', "tuv"},
+            {'9', "wxyz"}
+        };
+        
+        string currentCombination;
+        backtrack(digits, 0, mapping, currentCombination, result);
+        
+        return result;
+    }
+    
+    void backtrack(const string& digits, int index, const unordered_map<char, string>& mapping, string& currentCombination, vector<string>& result) {
+        if (index == digits.length()) {
+            result.push_back(currentCombination);
             return;
         }
         
-        string letters = digitToLetters.at(digits[idx]);
-        for(char i : letters){
-            backtrack(digits, idx + 1, comb + i, res, digitToLetters);
+        char digit = digits[index];
+        string letters = mapping.at(digit);
+        for (char letter : letters) {
+            currentCombination.push_back(letter);
+            backtrack(digits, index + 1, mapping, currentCombination, result);
+            currentCombination.pop_back(); // Backtrack by removing the last letter added
         }
-    }
-    vector<string> letterCombinations(string digits) {
-        vector<string> res;
-        if (digits.empty()) {
-            return res;
-        }
-        
-        unordered_map<char, string> digitToLetters = {
-            {'2', "abc"}, {'3', "def"}, {'4', "ghi"}, {'5', "jkl"},
-            {'6', "mno"}, {'7', "pqrs"}, {'8', "tuv"}, {'9', "wxyz"}
-        };
-        backtrack(digits, 0, "", res, digitToLetters);
-        
-        return res;
     }
 };
