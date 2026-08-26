@@ -14,6 +14,7 @@
 | [0031-next-permutation](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0031-next-permutation) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0035-search-insert-position) |
+| [0036-valid-sudoku](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0036-valid-sudoku) |
 | [0066-plus-one](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0088-merge-sorted-array) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
@@ -29,6 +30,7 @@
 | [0013-roman-to-integer](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0030-substring-with-concatenation-of-all-words) |
+| [0036-valid-sudoku](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0036-valid-sudoku) |
 ## Linked List
 |  |
 | ------- |
@@ -176,4 +178,8 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0022-generate-parentheses) |
+## Matrix
+|  |
+| ------- |
+| [0036-valid-sudoku](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0036-valid-sudoku) |
 <!---LeetCode Topics End-->
