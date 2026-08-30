@@ -31,6 +31,7 @@
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0036-valid-sudoku](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0036-valid-sudoku) |
+| [0205-isomorphic-strings](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0205-isomorphic-strings) |
 ## Linked List
 |  |
 | ------- |
@@ -103,6 +104,7 @@
 | [0125-valid-palindrome](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0125-valid-palindrome) |
 | [0168-excel-sheet-column-title](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0171-excel-sheet-column-number) |
+| [0205-isomorphic-strings](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0205-isomorphic-strings) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Sorting
 |  |
