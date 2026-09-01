@@ -1,37 +1,41 @@
 class Solution {
 public:
-    
-    bool checkSubstring(unordered_map<string, int> wordCount, string s, int wordLen) {
-        for(int j=0; j<s.size(); j+=wordLen) {
-            string w = s.substr(j, wordLen);
-            if(wordCount.find(w) != wordCount.end()) {
-                if(--wordCount[w] == -1) {
-                    return false;
-                }
-            } else {
-                return false;
-            }
-        }
-        return true;
-    }
-
     vector<int> findSubstring(string s, vector<string>& words) {
         vector<int> res;
-        int wordLen = words[0].size();
-        int sLen = s.size();
-        int wordsWindow = words.size() * wordLen;
-        
-        unordered_map<string, int> wordCount;
-        for(int i=0; i<words.size(); i++) {
-            wordCount[words[i]]++;
-        }
-        
-        int i = 0;
-        while(i + wordsWindow <= sLen) {
-            if(checkSubstring(wordCount, s.substr(i, wordsWindow), wordLen)) {
-                res.push_back(i);
+        int word_len = words[0].size();
+        int num_words = words.size();
+        int total_len = word_len * num_words;
+
+        if (s.size() < total_len) return res;
+
+        unordered_map<string, int> word_count;
+        for (string& word : words) word_count[word]++;
+
+        for (int i = 0; i < word_len; i++) {
+            int left = i, count = 0;
+            unordered_map<string, int> window;
+
+            for (int j = i; j + word_len <= s.size(); j += word_len) {
+                string word = s.substr(j, word_len);
+
+                if (word_count.find(word) != word_count.end()) {
+                    window[word]++;
+                    count++;
+
+                    while (window[word] > word_count[word]) {
+                        string left_word = s.substr(left, word_len);
+                        window[left_word]--;
+                        count--;
+                        left += word_len;
+                    }
+
+                    if (count == num_words) res.push_back(left);
+                } else {
+                    window.clear();
+                    count = 0;
+                    left = j + word_len;
+                }
             }
-            i++;
         }
         return res;
     }
