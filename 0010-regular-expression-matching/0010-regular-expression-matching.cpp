@@ -1,18 +1,36 @@
 class Solution {
-    bool rec(int id1, int id2, string s, string p, vector<vector<int>>& dp) {
-        if(id2 == p.size()) return id1 == s.size();
-        if(dp[id1][id2] != -1) return dp[id1][id2];
-
-        bool ok = (id1 < s.size() && (s[id1] == p[id2] || p[id2] == '.'));
-
-        if(id2 + 1 < p.size() && p[id2 + 1] == '*') {
-            return dp[id1][id2] = rec(id1, id2 + 2, s, p, dp) || (ok && rec(id1 + 1, id2, s, p, dp));
-        }
-        return dp[id1][id2] = (ok && rec(id1 + 1, id2 + 1, s, p, dp));
-    }
 public:
+bool solve(string &s,string &p,int i,int j,vector<vector<int>>&dp){
+// base condition if  we pass whole p string and check string s is also passed or not 
+    if (j == p.length()) {
+            return i == s.length();
+        }
+
+    
+     // if the i,j is  already computed than skip to find
+    if(dp[i][j]!=-1){
+        return dp[i][j];
+    }
+
+    // find the character at i index of string s anf the character at j index aat string p is equal or p[j]='.' than firstMatch is true
+    bool firstMatch = (i < s.length() && (s[i] == p[j] || p[j] == '.'));
+// check for the use of '*' if '*' is use for skip or how many seqence repetedly
+//store the value in dp 
+  if (j + 1 < p.length() && p[j + 1] == '*') {
+           
+            dp[i][j] = solve(s, p, i, j + 2, dp) || (firstMatch && solve(s, p, i + 1, j, dp));
+        } else {
+          
+            dp[i][j] = firstMatch && solve(s, p, i + 1, j + 1, dp);
+        }
+//return dp[i][j]
+    return dp[i][j];
+}
     bool isMatch(string s, string p) {
-        vector<vector<int>> dp(s.size()+1, vector<int>(p.size() + 1, -1));
-        return rec(0, 0, s, p, dp);
+       //intialize dp vector with length+1 
+        vector<vector<int>>v(s.length()+1,vector<int>(p.length()+1,-1));
+//call the function
+        return solve(s,p,0,0,v);
+            
     }
 };
