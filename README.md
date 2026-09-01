@@ -46,6 +46,7 @@
 | [0013-roman-to-integer](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0067-add-binary) |
+| [0070-climbing-stairs](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0070-climbing-stairs) |
 | [0168-excel-sheet-column-title](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0171-excel-sheet-column-number) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -135,6 +136,7 @@
 | [0005-longest-palindromic-substring](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0005-longest-palindromic-substring) |
 | [0010-regular-expression-matching](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0010-regular-expression-matching) |
 | [0022-generate-parentheses](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0022-generate-parentheses) |
+| [0070-climbing-stairs](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0119-pascals-triangle-ii) |
 ## Stack
@@ -187,4 +189,8 @@
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0036-valid-sudoku) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
