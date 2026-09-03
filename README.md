@@ -31,6 +31,7 @@
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0036-valid-sudoku](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0036-valid-sudoku) |
+| [0202-happy-number](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0205-isomorphic-strings) |
 ## Linked List
 |  |
@@ -49,6 +50,7 @@
 | [0070-climbing-stairs](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0070-climbing-stairs) |
 | [0168-excel-sheet-column-title](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0171-excel-sheet-column-number) |
+| [0202-happy-number](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0202-happy-number) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
@@ -74,6 +76,7 @@
 | [0031-next-permutation](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0031-next-permutation) |
 | [0088-merge-sorted-array](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0125-valid-palindrome) |
+| [0202-happy-number](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0202-happy-number) |
 ## Greedy
 |  |
 | ------- |
@@ -193,4 +196,8 @@
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0070-climbing-stairs) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
