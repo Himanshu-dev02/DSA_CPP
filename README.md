@@ -15,6 +15,7 @@
 | [0033-search-in-rotated-sorted-array](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0035-search-insert-position) |
 | [0036-valid-sudoku](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0036-valid-sudoku) |
+| [0048-rotate-image](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0088-merge-sorted-array) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
@@ -46,6 +47,7 @@
 | [0009-palindrome-number](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0009-palindrome-number) |
 | [0012-integer-to-roman](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0013-roman-to-integer) |
+| [0048-rotate-image](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0067-add-binary) |
 | [0070-climbing-stairs](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0070-climbing-stairs) |
@@ -194,6 +196,7 @@
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0036-valid-sudoku) |
+| [0048-rotate-image](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0048-rotate-image) |
 ## Memoization
 |  |
 | ------- |
