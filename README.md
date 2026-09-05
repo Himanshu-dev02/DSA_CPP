@@ -15,6 +15,7 @@
 | [0033-search-in-rotated-sorted-array](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0035-search-insert-position) |
 | [0036-valid-sudoku](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0036-valid-sudoku) |
+| [0037-sudoku-solver](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0037-sudoku-solver) |
 | [0048-rotate-image](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0088-merge-sorted-array) |
@@ -32,6 +33,7 @@
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0036-valid-sudoku](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0036-valid-sudoku) |
+| [0037-sudoku-solver](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0037-sudoku-solver) |
 | [0202-happy-number](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0205-isomorphic-strings) |
 ## Linked List
@@ -188,6 +190,7 @@
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0022-generate-parentheses) |
+| [0037-sudoku-solver](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0037-sudoku-solver) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -196,6 +199,7 @@
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0036-valid-sudoku) |
+| [0037-sudoku-solver](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0037-sudoku-solver) |
 | [0048-rotate-image](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0048-rotate-image) |
 ## Memoization
 |  |
@@ -205,4 +209,12 @@
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0202-happy-number) |
+## Algorithm X
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0037-sudoku-solver) |
+## Dancing Links
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0037-sudoku-solver) |
 <!---LeetCode Topics End-->
