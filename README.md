@@ -53,6 +53,7 @@
 | [0048-rotate-image](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0050-powx-n) |
 | [0060-permutation-sequence](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0060-permutation-sequence) |
+| [0062-unique-paths](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0067-add-binary) |
 | [0070-climbing-stairs](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0070-climbing-stairs) |
@@ -151,6 +152,7 @@
 | [0005-longest-palindromic-substring](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0005-longest-palindromic-substring) |
 | [0010-regular-expression-matching](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0010-regular-expression-matching) |
 | [0022-generate-parentheses](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0022-generate-parentheses) |
+| [0062-unique-paths](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0119-pascals-triangle-ii) |
@@ -232,4 +234,8 @@
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0023-merge-k-sorted-lists) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
