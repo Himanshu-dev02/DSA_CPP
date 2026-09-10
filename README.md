@@ -34,6 +34,7 @@
 | [0030-substring-with-concatenation-of-all-words](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0036-valid-sudoku](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0037-sudoku-solver) |
+| [0141-linked-list-cycle](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0141-linked-list-cycle) |
 | [0202-happy-number](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0205-isomorphic-strings) |
 ## Linked List
@@ -42,6 +43,7 @@
 | [0002-add-two-numbers](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0002-add-two-numbers) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0023-merge-k-sorted-lists](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0023-merge-k-sorted-lists) |
+| [0141-linked-list-cycle](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0141-linked-list-cycle) |
 ## Math
 |  |
 | ------- |
@@ -89,6 +91,7 @@
 | [0031-next-permutation](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0031-next-permutation) |
 | [0088-merge-sorted-array](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0125-valid-palindrome) |
+| [0141-linked-list-cycle](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0141-linked-list-cycle) |
 | [0202-happy-number](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0202-happy-number) |
 ## Greedy
 |  |
@@ -220,6 +223,7 @@
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
+| [0141-linked-list-cycle](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0141-linked-list-cycle) |
 | [0202-happy-number](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0202-happy-number) |
 ## Algorithm X
 |  |
