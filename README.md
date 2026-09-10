@@ -57,6 +57,7 @@
 | [0066-plus-one](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0067-add-binary) |
 | [0070-climbing-stairs](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0070-climbing-stairs) |
+| [0089-gray-code](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0089-gray-code) |
 | [0168-excel-sheet-column-title](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0171-excel-sheet-column-number) |
 | [0202-happy-number](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0202-happy-number) |
@@ -186,6 +187,7 @@
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0067-add-binary) |
+| [0089-gray-code](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0089-gray-code) |
 ## Simulation
 |  |
 | ------- |
@@ -200,6 +202,7 @@
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0022-generate-parentheses) |
 | [0037-sudoku-solver](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0037-sudoku-solver) |
+| [0089-gray-code](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0089-gray-code) |
 ## Bracket Sequences
 |  |
 | ------- |
