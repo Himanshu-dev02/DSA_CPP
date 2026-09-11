@@ -35,6 +35,7 @@
 | [0036-valid-sudoku](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0037-sudoku-solver) |
 | [0141-linked-list-cycle](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0141-linked-list-cycle) |
+| [0160-intersection-of-two-linked-lists](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0160-intersection-of-two-linked-lists) |
 | [0202-happy-number](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0205-isomorphic-strings) |
 ## Linked List
@@ -44,6 +45,7 @@
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0023-merge-k-sorted-lists](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0023-merge-k-sorted-lists) |
 | [0141-linked-list-cycle](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0141-linked-list-cycle) |
+| [0160-intersection-of-two-linked-lists](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0160-intersection-of-two-linked-lists) |
 ## Math
 |  |
 | ------- |
@@ -92,6 +94,7 @@
 | [0088-merge-sorted-array](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0141-linked-list-cycle) |
+| [0160-intersection-of-two-linked-lists](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0160-intersection-of-two-linked-lists) |
 | [0202-happy-number](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0202-happy-number) |
 ## Greedy
 |  |
