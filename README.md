@@ -44,6 +44,7 @@
 | [0002-add-two-numbers](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0002-add-two-numbers) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0023-merge-k-sorted-lists](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0023-merge-k-sorted-lists) |
+| [0024-swap-nodes-in-pairs](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0024-swap-nodes-in-pairs) |
 | [0141-linked-list-cycle](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0160-intersection-of-two-linked-lists) |
 ## Math
@@ -73,6 +74,7 @@
 | ------- |
 | [0002-add-two-numbers](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0002-add-two-numbers) |
 | [0010-regular-expression-matching](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0010-regular-expression-matching) |
+| [0024-swap-nodes-in-pairs](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0024-swap-nodes-in-pairs) |
 | [0050-powx-n](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0050-powx-n) |
 | [0060-permutation-sequence](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0060-permutation-sequence) |
 ## Number Theory
