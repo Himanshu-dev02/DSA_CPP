@@ -22,6 +22,7 @@
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0118-pascals-triangle](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0119-pascals-triangle-ii) |
+| [1838-frequency-of-the-most-frequent-element](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Hash Table
 |  |
@@ -102,12 +103,14 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0011-container-with-most-water) |
+| [1838-frequency-of-the-most-frequent-element](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Binary Search
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0004-median-of-two-sorted-arrays) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0035-search-insert-position) |
+| [1838-frequency-of-the-most-frequent-element](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## String
 |  |
 | ------- |
@@ -137,6 +140,7 @@
 | [0015-3sum](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0016-3sum-closest) |
 | [0088-merge-sorted-array](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0088-merge-sorted-array) |
+| [1838-frequency-of-the-most-frequent-element](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -191,6 +195,7 @@
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0030-substring-with-concatenation-of-all-words) |
+| [1838-frequency-of-the-most-frequent-element](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -250,4 +255,8 @@
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0062-unique-paths) |
+## Prefix Sum
+|  |
+| ------- |
+| [1838-frequency-of-the-most-frequent-element](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/1838-frequency-of-the-most-frequent-element) |
 <!---LeetCode Topics End-->
