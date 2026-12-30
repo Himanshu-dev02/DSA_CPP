@@ -23,6 +23,7 @@
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0118-pascals-triangle](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0119-pascals-triangle-ii) |
+| [0169-majority-element](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0169-majority-element) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Hash Table
@@ -38,6 +39,7 @@
 | [0037-sudoku-solver](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0037-sudoku-solver) |
 | [0141-linked-list-cycle](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0160-intersection-of-two-linked-lists) |
+| [0169-majority-element](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0205-isomorphic-strings) |
 ## Linked List
@@ -142,6 +144,7 @@
 | [0015-3sum](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0016-3sum-closest) |
 | [0088-merge-sorted-array](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0169-majority-element) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Divide and Conquer
 |  |
@@ -149,6 +152,7 @@
 | [0004-median-of-two-sorted-arrays](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0004-median-of-two-sorted-arrays) |
 | [0023-merge-k-sorted-lists](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0023-merge-k-sorted-lists) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0169-majority-element](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0169-majority-element) |
 ## Tree
 |  |
 | ------- |
@@ -261,4 +265,12 @@
 |  |
 | ------- |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/1838-frequency-of-the-most-frequent-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Himanshu-dev02/DSA_CPP/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
